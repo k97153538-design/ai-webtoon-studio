@@ -310,7 +310,7 @@ def main():
         s7, 0.5, 5.65, 12.3, 1.4,
         "GitHub Public 저장소 (소스 코드 다운로드)",
         [
-            "GitHub URL: https://github.com/여기에_본인_Public_저장소_URL_입력  (Public 설정 필수)",
+            "GitHub URL: https://github.com/k97153538-design/ai-webtoon-studio  (Public · 소스 코드 다운로드 가능)",
         ],
         fill_rgb=C_CARBON, title_rgb=C_AMBER, body_rgb=C_WHITE,
     )

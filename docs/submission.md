@@ -17,7 +17,7 @@
    - 어려웠던 점: 모델 버전 변경 대응(`models.list()` 동적 선택으로 해결), 컷 간 캐릭터 일관성, 비용 통제
    - Future Work: 참조 이미지(IP-Adapter/Image-to-Image) 기반 일관성 강화, PSD/클립스튜디오 레이어 직접 내보내기, 다회차 연재 메모리
 6. **소스 코드 (GitHub Public)**:
-   - GitHub URL: `여기에 Public 저장소 URL 기입`
+   - GitHub URL: https://github.com/k97153538-design/ai-webtoon-studio (Public)
 
 ## 2. 시연 영상 대본 (약 8~10분, MP4 원본 + 720p 이하 백업)
 1. **(0:00~1:00) 오프닝 & 프로젝트 소개**: 1인 창작 파이프라인과 BYOK 설계 배경 설명
