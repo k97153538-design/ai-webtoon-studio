@@ -56,4 +56,4 @@ scripts/
 
 ## 📎 제출 링크 (작성용)
 - **GitHub (Public)**: https://github.com/k97153538-design/ai-webtoon-studio
-- **YouTube 시연 영상 (공개/일부 공개)**: `여기에 YouTube URL 입력`
+- **YouTube 시연 영상 (공개/일부 공개)**: https://youtu.be/5SByOmDLVSU

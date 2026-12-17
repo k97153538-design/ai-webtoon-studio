@@ -265,7 +265,7 @@ def main():
         s6, 0.7, 1.4, 11.9, 1.6,
         "YouTube 시연 영상 URL (공개 / 일부 공개)",
         [
-            "YouTube 링크: https://youtu.be/여기에_업로드한_영상_URL_입력",
+            "YouTube 링크: https://youtu.be/5SByOmDLVSU (공개 설정 완료)",
             "제출 파일: 원본 MP4 (5~15분) / LMS 용량 초과 시 720p 이하 인코딩본 동봉",
         ],
         fill_rgb=C_CARBON, title_rgb=C_AMBER, body_rgb=C_WHITE,
