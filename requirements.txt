@@ -1,0 +1,7 @@
+streamlit>=1.40
+google-genai>=1.0
+pillow>=10.0
+pytoshop>=1.2
+six>=1.16
+numpy>=1.26
+pytest>=8

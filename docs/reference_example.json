@@ -1,0 +1,36 @@
+{
+  "title": "웹툰 원고 컷 레퍼런스 예시",
+  "canvas": {
+    "width_px": 1000,
+    "height_px": 10000,
+    "gap_px": 140
+  },
+  "cuts": [
+    {
+      "cut": 1,
+      "canvas_xy": [40, 80],
+      "panel_size": [920, 920],
+      "composition": "원룸 현관 앞, 거대한 택배 상자를 내려다보는 지우의 전신 샷",
+      "dialogue": "어라? 나 이런 거 시킨 적 없는데… '신계 반송 불가'?",
+      "bubble_pos": "top",
+      "bubble_box": [28, 24, 480, 104],
+      "sfx": "띵동—!",
+      "sfx_pos": "bottom_right",
+      "sfx_anchor": [740, 844],
+      "image_prompt": "Korean webtoon style, young woman in casual homewear looking down at a glowing parcel box at apartment doorway"
+    },
+    {
+      "cut": 2,
+      "canvas_xy": [40, 1140],
+      "panel_size": [920, 920],
+      "composition": "상자 속에서 빛과 함께 솟아오르는 카엘의 클로즈업",
+      "dialogue": "감히 하급 신 카엘을 택배로 부치다니, 신계 물류팀 가만 안 둔다!",
+      "bubble_pos": "top",
+      "bubble_box": [28, 24, 510, 104],
+      "sfx": "번쩍!!",
+      "sfx_pos": "bottom_right",
+      "sfx_anchor": [740, 844],
+      "image_prompt": "Korean romance fantasy webtoon style, handsome young deity emerging from a cardboard box with golden sparkles"
+    }
+  ]
+}
